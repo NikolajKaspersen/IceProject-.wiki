@@ -6,7 +6,7 @@ Programmet skal kunne vise hvor mange værelser er til rådighed og vise rummets
 Man skal kunne bestille roomservice på værelset.
 Programmet skal kunne checkout et værelse og vise en kvittering.
 Man skal kunne afbestille et værelse.
-Man skal kunne læse og skrive data via en fil.
+Man skal kunne læse og skrive data via en fil og selve programmet kører igennem consolen.
 
 ![hotel-presidente-4s](https://user-images.githubusercontent.com/90337316/167769739-5c0f9adc-4539-4e13-aeca-98f57e6780ad.jpg)
 
